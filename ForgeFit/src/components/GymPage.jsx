@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Brand from './Brand.jsx'
 import ThemeToggle from './ThemeToggle.jsx'
+import Footer from './Footer.jsx'
 
 const gymPhotos = [
   { src: 'photo-1534438327276-14e5300c3a48', title: 'Room to get stronger', label: 'THE FLOOR', className: 'gallery-wide' },
@@ -40,6 +41,7 @@ export default function GymPage() {
         </section>
         <section className="gym-endcap"><span>READY WHEN YOU ARE</span><h2>Come find your <em>edge.</em></h2><a href="/#membership" className="button-primary">Let’s get started <span>↗</span></a></section>
       </main>
+      <Footer />
     </div>
   )
 }
