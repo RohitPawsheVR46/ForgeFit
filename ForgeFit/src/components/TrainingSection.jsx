@@ -19,7 +19,7 @@ export default function TrainingSection() {
           </article>
         ))}
       </div>
-      <div className="training-cta" id="membership"><span>YOUR FIRST REP STARTS HERE</span><a href="/gym">Come see what we’re about <b>↗</b></a></div>
+      <div className="training-cta"><span>YOUR FIRST REP STARTS HERE</span><a href="/gym">Come see what we’re about <b>↗</b></a></div>
     </section>
   )
 }
