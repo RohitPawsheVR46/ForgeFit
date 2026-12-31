@@ -1,11 +1,11 @@
-import React from 'react'
+import { useState } from 'react'
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import GymPage from './components/GymPage.jsx'
+import './App.css'
 
-const App = () => {
-  return (
-    <div className='bg-red-400'>
-      yooo
-    </div>
-  )
+export default function App() {
+  const [dark, setDark] = useState(true)
+  if (window.location.pathname.replace(/\/$/, '') === '/gym') return <GymPage />
+  return <div className={`app-shell ${dark ? 'theme-dark' : 'theme-light'}`}><Navbar dark={dark} onToggle={() => setDark(!dark)} /><Hero /></div>
 }
-
-export default App

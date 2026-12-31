@@ -1,1 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --cream: #F0E8CE;
+  --orange: #E95E14;
+  --rust: #C7470E;
+  --deep-rust: #681D06;
+  --black: #050201;
+  --page: var(--black);
+  --ink: var(--cream);
+  --muted: rgba(240, 232, 206, .68);
+  --glass: rgba(13, 9, 6, .52);
+  --line: rgba(240, 232, 206, .15);
+  --display: 'Barlow Condensed', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, a { font: inherit; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; }
+::selection { background: var(--orange); color: var(--black); }
+
+.theme-light {
+  --page: var(--cream);
+  --ink: #20130c;
+  --muted: rgba(32, 19, 12, .72);
+  --glass: rgba(240, 232, 206, .58);
+  --line: rgba(32, 19, 12, .17);
+}
