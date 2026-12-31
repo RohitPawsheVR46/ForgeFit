@@ -1,7 +1,6 @@
 export default function Hero() {
   return (
-    <main id="home">
-      <section className="hero" aria-labelledby="hero-title">
+    <section className="hero" id="home" aria-labelledby="hero-title">
         <div className="hero-image" aria-hidden="true" />
         <div className="hero-shade" aria-hidden="true" />
         <div className="hero-content">
@@ -16,8 +15,6 @@ export default function Hero() {
         </div>
         <div className="hero-side-note"><span>01 / 03</span><i /><span>MAKE IT COUNT</span></div>
         <a className="scroll-cue" href="#training"><span className="scroll-mark" /> Scroll to explore</a>
-      </section>
-      <section className="below-fold" id="training"><span className="below-kicker">01 — YOUR SPACE TO GROW</span><h2>Show up. Get stronger. <em>Repeat.</em></h2><a id="story" href="#membership">Meet your new favorite place <span>↗</span></a><span id="membership" className="anchor-target" /></section>
-    </main>
+    </section>
   )
 }
